@@ -4,6 +4,8 @@ import Stack from '@mui/material/Stack';
 import { styled } from '@mui/material/styles';
 import product1 from '../assets/product1.jpg'
 import DeleteIcon from '@mui/icons-material/Delete';
+import NumberSpinner from '../Components/NumberSpinner';
+
 
 import Table from '@mui/material/Table';
 import TableBody from '@mui/material/TableBody';
@@ -58,7 +60,18 @@ const Cart = () => {
                   style={{ objectFit: 'cover', borderRadius: '6px' }}
                 />
               </TableCell>
-              <TableCell align="right">carbs</TableCell>
+              <TableCell align="right">
+                <Box
+      sx={{
+        display: 'flex',
+        flexDirection: 'column',
+        gap: 4,
+        justifyContent: 'center',
+      }}
+    >
+      <NumberSpinner label="Number Spinner"  min={1} max={40} />
+    </Box>
+              </TableCell>
               <TableCell align="right">$10</TableCell>
               <TableCell align="right"><DeleteIcon/></TableCell>
             </TableRow>
@@ -73,7 +86,7 @@ const Cart = () => {
            <Typography variant='h6'>
              Total:<span>$10</span>
           </Typography>
-          <Button sx={{backgroundColor:'green',marginTop:'30px'}} variant="contained">Contained</Button>
+          <Button sx={{backgroundColor:'green',marginTop:'30px'}} variant="contained">Buy</Button>
           </Item>
       </Stack>
     </Box>

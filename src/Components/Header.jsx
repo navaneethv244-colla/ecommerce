@@ -42,7 +42,9 @@ const Header = () => {
               Home
             </Button>
            </Link>
-           <Link to={'/products'}>
+           <Link to={'/products'} style={{
+            textDecoration:'none'
+           }}>
             <Button sx={{ my: 2, color: 'white', display: 'block' }}>
              View all products
             </Button>
